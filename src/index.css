@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;600;700;900&family=Quicksand:wght@300;400;500;600;700&family=Great+Vibes&family=Sacramento&display=swap');
+
+:root {
+  --rose: #e8a0bf;
+  --deep-rose: #c2185b;
+  --hot-pink: #ff4081;
+  --blush: #fce4ec;
+  --lavender: #e1bee7;
+  --soft-purple: #9c27b0;
+  --gold: #d4a574;
+  --cream: #fff8f0;
+  --dark: #1a0a1e;
+  --darker: #0d0612;
+  --text: #4a2c4e;
+  --text-light: rgba(255, 255, 255, 0.8);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--rose), var(--deep-rose));
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--rose);
+  color: white;
+}
